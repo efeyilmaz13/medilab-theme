@@ -1739,3 +1739,8 @@ section,
 .starter-section {
   /* Add your styles here */
 }
+.img-fluid {
+  width: 100%;
+  max-width: 650px;
+  max-height: 410px;
+}
